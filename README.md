@@ -1,7 +1,7 @@
 # Hey, I'm Tanisha Ravindran 👋
 
 **Junior @ Iowa State University**  
-BS Computer Science Honors | Minor in AI, Data Science & Cybersecurity
+BS Computer Science Honors | Minors in AI, Data Science & Cybersecurity
 
 ---
 
